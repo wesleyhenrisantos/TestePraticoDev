@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TestePraticoDevCSharp.BLL\TestePraticoDevCSharp.BLL.csproj" Id="d7d9d4f2-9bf6-4b80-932f-35136cfab89f" />
+  <Project Path="TestePraticoDevCSharp.DAL\TestePraticoDevCSharp.DAL.csproj" Id="0757bde5-1f52-4ef6-a8b7-56990c2bdff5" />
+  <Project Path="TestePraticoDevCSharp.Domain\TestePraticoDevCSharp.Domain.csproj" Id="c08dcb60-1ab7-4e10-8bc6-da2f58a27e96" />
+  <Project Path="TestePraticoDevCSharp\TestePraticoDevCSharp.csproj" Id="01180bc4-a803-4f9e-bf7e-c64c75f5577a" />
+</Solution>

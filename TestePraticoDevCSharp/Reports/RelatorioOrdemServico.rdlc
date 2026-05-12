@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2008/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <DataSources>
+	<DataSource Name="DummyDataSource">
+	  <ConnectionProperties>
+		<DataProvider>System.Data.DataSet</DataProvider>
+		<ConnectString />
+	  </ConnectionProperties>
+	  <rd:DataSourceID>0b0d4e3c-7c44-4b63-9d9f-7b73f55a4c0e</rd:DataSourceID>
+	</DataSource>
+  </DataSources>
+  <DataSets>
+	<DataSet Name="Linhas">
+	  <Fields>
+		<Field Name="OrdemServicoId"><DataField>OrdemServicoId</DataField><rd:TypeName>System.Int32</rd:TypeName></Field>
+		<Field Name="DataAbertura"><DataField>DataAbertura</DataField><rd:TypeName>System.DateTime</rd:TypeName></Field>
+		<Field Name="DataConclusao"><DataField>DataConclusao</DataField><rd:TypeName>System.DateTime</rd:TypeName></Field>
+		<Field Name="Status"><DataField>Status</DataField><rd:TypeName>System.Int32</rd:TypeName></Field>
+		<Field Name="ClienteId"><DataField>ClienteId</DataField><rd:TypeName>System.Int32</rd:TypeName></Field>
+		<Field Name="ClienteNome"><DataField>ClienteNome</DataField><rd:TypeName>System.String</rd:TypeName></Field>
+		<Field Name="ValorTotal"><DataField>ValorTotal</DataField><rd:TypeName>System.Decimal</rd:TypeName></Field>
+		<Field Name="ValorImpostos"><DataField>ValorImpostos</DataField><rd:TypeName>System.Decimal</rd:TypeName></Field>
+		<Field Name="ValorTotalComImpostos"><DataField>ValorTotalComImpostos</DataField><rd:TypeName>System.Decimal</rd:TypeName></Field>
+	  </Fields>
+	  <Query>
+		<DataSourceName>DummyDataSource</DataSourceName>
+		<CommandText />
+	  </Query>
+	</DataSet>
+  </DataSets>
+  <Body>
+	<ReportItems>
+	  <Textbox Name="txtTitulo">
+		<CanGrow>true</CanGrow>
+		<KeepTogether>true</KeepTogether>
+		<Paragraphs>
+		  <Paragraph>
+			<TextRuns>
+			  <TextRun>
+				<Value>Relatório de Ordens de Serviço</Value>
+				<Style>
+				  <FontSize>16pt</FontSize>
+				  <FontWeight>Bold</FontWeight>
+				</Style>
+			  </TextRun>
+			</TextRuns>
+			<Style />
+		  </Paragraph>
+		</Paragraphs>
+		<Top>0.2cm</Top>
+		<Left>0.2cm</Left>
+		<Height>0.8cm</Height>
+		<Width>19cm</Width>
+		<Style />
+	  </Textbox>
+
+	  <Tablix Name="tabLinhas">
+		<TablixBody>
+		  <TablixColumns>
+			<TablixColumn><Width>2cm</Width></TablixColumn>
+			<TablixColumn><Width>2.5cm</Width></TablixColumn>
+			<TablixColumn><Width>2.5cm</Width></TablixColumn>
+			<TablixColumn><Width>2.5cm</Width></TablixColumn>
+			<TablixColumn><Width>6cm</Width></TablixColumn>
+			<TablixColumn><Width>2.5cm</Width></TablixColumn>
+			<TablixColumn><Width>2.5cm</Width></TablixColumn>
+			<TablixColumn><Width>2.5cm</Width></TablixColumn>
+		  </TablixColumns>
+		  <TablixRows>
+			<TablixRow>
+			  <Height>0.6cm</Height>
+			  <TablixCells>
+				<TablixCell><CellContents><Textbox Name="hOs"><Paragraphs><Paragraph><TextRuns><TextRun><Value>OS</Value><Style><FontWeight>Bold</FontWeight></Style></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><TextAlign>Center</TextAlign><PaddingLeft>4pt</PaddingLeft><PaddingRight>4pt</PaddingRight></Style></Textbox></CellContents></TablixCell>
+				<TablixCell><CellContents><Textbox Name="hAbertura"><Paragraphs><Paragraph><TextRuns><TextRun><Value>Abertura</Value><Style><FontWeight>Bold</FontWeight></Style></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><TextAlign>Center</TextAlign><PaddingLeft>4pt</PaddingLeft><PaddingRight>4pt</PaddingRight></Style></Textbox></CellContents></TablixCell>
+				<TablixCell><CellContents><Textbox Name="hConclusao"><Paragraphs><Paragraph><TextRuns><TextRun><Value>Conclusão</Value><Style><FontWeight>Bold</FontWeight></Style></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><TextAlign>Center</TextAlign><PaddingLeft>4pt</PaddingLeft><PaddingRight>4pt</PaddingRight></Style></Textbox></CellContents></TablixCell>
+				<TablixCell><CellContents><Textbox Name="hStatus"><Paragraphs><Paragraph><TextRuns><TextRun><Value>Status</Value><Style><FontWeight>Bold</FontWeight></Style></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><TextAlign>Center</TextAlign><PaddingLeft>4pt</PaddingLeft><PaddingRight>4pt</PaddingRight></Style></Textbox></CellContents></TablixCell>
+				<TablixCell><CellContents><Textbox Name="hCliente"><Paragraphs><Paragraph><TextRuns><TextRun><Value>Cliente</Value><Style><FontWeight>Bold</FontWeight></Style></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><PaddingLeft>6pt</PaddingLeft><PaddingRight>4pt</PaddingRight></Style></Textbox></CellContents></TablixCell>
+				<TablixCell><CellContents><Textbox Name="hTotal"><Paragraphs><Paragraph><TextRuns><TextRun><Value>Total</Value><Style><FontWeight>Bold</FontWeight></Style></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><TextAlign>Right</TextAlign><PaddingLeft>2pt</PaddingLeft><PaddingRight>4pt</PaddingRight></Style></Textbox></CellContents></TablixCell>
+				<TablixCell><CellContents><Textbox Name="hImpostos"><Paragraphs><Paragraph><TextRuns><TextRun><Value>Impostos</Value><Style><FontWeight>Bold</FontWeight></Style></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><TextAlign>Right</TextAlign><PaddingLeft>2pt</PaddingLeft><PaddingRight>4pt</PaddingRight></Style></Textbox></CellContents></TablixCell>
+				<TablixCell><CellContents><Textbox Name="hTotalImp"><Paragraphs><Paragraph><TextRuns><TextRun><Value>Total c/ Imp.</Value><Style><FontWeight>Bold</FontWeight></Style></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><TextAlign>Right</TextAlign><PaddingLeft>2pt</PaddingLeft><PaddingRight>4pt</PaddingRight></Style></Textbox></CellContents></TablixCell>
+			  </TablixCells>
+			</TablixRow>
+			<TablixRow>
+			  <Height>0.55cm</Height>
+			  <TablixCells>
+				<TablixCell>
+				  <CellContents>
+					<Textbox Name="gCliente">
+					  <CanGrow>true</CanGrow>
+					  <KeepTogether>true</KeepTogether>
+					  <Paragraphs>
+						<Paragraph>
+						  <TextRuns>
+							<TextRun>
+							  <Value>= "Cliente: " &amp; First(Fields!ClienteNome.Value) &amp; " (ID: " &amp; First(Fields!ClienteId.Value) &amp; ")"</Value>
+							  <Style>
+								<FontWeight>Bold</FontWeight>
+							  </Style>
+							</TextRun>
+						  </TextRuns>
+						  <Style />
+						</Paragraph>
+					  </Paragraphs>
+					  <Style>
+						<BackgroundColor>#EFEFEF</BackgroundColor>
+						<PaddingLeft>4pt</PaddingLeft>
+						<PaddingRight>2pt</PaddingRight>
+					  </Style>
+					</Textbox>
+				  </CellContents>
+				</TablixCell>
+				<TablixCell><CellContents><Textbox Name="gClienteFill2"><Paragraphs><Paragraph><TextRuns><TextRun><Value></Value></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><BackgroundColor>#EFEFEF</BackgroundColor></Style></Textbox></CellContents></TablixCell>
+				<TablixCell><CellContents><Textbox Name="gClienteFill3"><Paragraphs><Paragraph><TextRuns><TextRun><Value></Value></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><BackgroundColor>#EFEFEF</BackgroundColor></Style></Textbox></CellContents></TablixCell>
+				<TablixCell><CellContents><Textbox Name="gClienteFill4"><Paragraphs><Paragraph><TextRuns><TextRun><Value></Value></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><BackgroundColor>#EFEFEF</BackgroundColor></Style></Textbox></CellContents></TablixCell>
+				<TablixCell><CellContents><Textbox Name="gClienteFill5"><Paragraphs><Paragraph><TextRuns><TextRun><Value></Value></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><BackgroundColor>#EFEFEF</BackgroundColor></Style></Textbox></CellContents></TablixCell>
+				<TablixCell><CellContents><Textbox Name="gClienteFill6"><Paragraphs><Paragraph><TextRuns><TextRun><Value></Value></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><BackgroundColor>#EFEFEF</BackgroundColor></Style></Textbox></CellContents></TablixCell>
+				<TablixCell><CellContents><Textbox Name="gClienteFill7"><Paragraphs><Paragraph><TextRuns><TextRun><Value></Value></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><BackgroundColor>#EFEFEF</BackgroundColor></Style></Textbox></CellContents></TablixCell>
+				<TablixCell><CellContents><Textbox Name="gClienteFill8"><Paragraphs><Paragraph><TextRuns><TextRun><Value></Value></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><BackgroundColor>#EFEFEF</BackgroundColor></Style></Textbox></CellContents></TablixCell>
+			  </TablixCells>
+			</TablixRow>
+			<TablixRow>
+			  <Height>0.55cm</Height>
+			  <TablixCells>
+				<TablixCell><CellContents><Textbox Name="dOs"><Paragraphs><Paragraph><TextRuns><TextRun><Value>=Fields!OrdemServicoId.Value</Value></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><TextAlign>Center</TextAlign><PaddingLeft>4pt</PaddingLeft><PaddingRight>4pt</PaddingRight></Style></Textbox></CellContents></TablixCell>
+				<TablixCell><CellContents><Textbox Name="dAbertura"><Paragraphs><Paragraph><TextRuns><TextRun><Value>=Format(Fields!DataAbertura.Value, "dd/MM/yyyy")</Value></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><TextAlign>Center</TextAlign><PaddingLeft>4pt</PaddingLeft><PaddingRight>4pt</PaddingRight></Style></Textbox></CellContents></TablixCell>
+				<TablixCell><CellContents><Textbox Name="dConclusao"><Paragraphs><Paragraph><TextRuns><TextRun><Value>=IIF(IsNothing(Fields!DataConclusao.Value), "", Format(Fields!DataConclusao.Value, "dd/MM/yyyy"))</Value></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><TextAlign>Center</TextAlign><PaddingLeft>4pt</PaddingLeft><PaddingRight>4pt</PaddingRight></Style></Textbox></CellContents></TablixCell>
+				<TablixCell><CellContents><Textbox Name="dStatus"><Paragraphs><Paragraph><TextRuns><TextRun><Value>=Fields!Status.Value</Value></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><TextAlign>Center</TextAlign><PaddingLeft>4pt</PaddingLeft><PaddingRight>4pt</PaddingRight></Style></Textbox></CellContents></TablixCell>
+				<TablixCell><CellContents><Textbox Name="dCliente"><Paragraphs><Paragraph><TextRuns><TextRun><Value>=Fields!ClienteNome.Value</Value></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><PaddingLeft>6pt</PaddingLeft><PaddingRight>4pt</PaddingRight></Style></Textbox></CellContents></TablixCell>
+				<TablixCell><CellContents><Textbox Name="dTotal"><Paragraphs><Paragraph><TextRuns><TextRun><Value>=Fields!ValorTotal.Value</Value></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><Format>N2</Format><TextAlign>Right</TextAlign><PaddingLeft>2pt</PaddingLeft><PaddingRight>4pt</PaddingRight></Style></Textbox></CellContents></TablixCell>
+				<TablixCell><CellContents><Textbox Name="dImpostos"><Paragraphs><Paragraph><TextRuns><TextRun><Value>=Fields!ValorImpostos.Value</Value></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><Format>N2</Format><TextAlign>Right</TextAlign><PaddingLeft>2pt</PaddingLeft><PaddingRight>4pt</PaddingRight></Style></Textbox></CellContents></TablixCell>
+				<TablixCell><CellContents><Textbox Name="dTotalImp"><Paragraphs><Paragraph><TextRuns><TextRun><Value>=Fields!ValorTotalComImpostos.Value</Value></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><Format>N2</Format><TextAlign>Right</TextAlign><PaddingLeft>2pt</PaddingLeft><PaddingRight>4pt</PaddingRight></Style></Textbox></CellContents></TablixCell>
+			  </TablixCells>
+			</TablixRow>
+			<TablixRow>
+			  <Height>0.55cm</Height>
+			  <TablixCells>
+				<TablixCell>
+				  <CellContents>
+					<Textbox Name="ftLabel">
+					  <CanGrow>true</CanGrow>
+					  <KeepTogether>true</KeepTogether>
+					  <Paragraphs>
+						<Paragraph>
+						  <TextRuns>
+							<TextRun>
+							  <Value>= "Total do cliente (" &amp; Count(Fields!OrdemServicoId.Value) &amp; " OS):"</Value>
+							  <Style>
+								<FontWeight>Bold</FontWeight>
+							  </Style>
+							</TextRun>
+						  </TextRuns>
+						  <Style />
+						</Paragraph>
+					  </Paragraphs>
+					  <Style>
+							<TopBorder>
+							  <Style>Solid</Style>
+							</TopBorder>
+							<PaddingLeft>4pt</PaddingLeft>
+							<PaddingRight>4pt</PaddingRight>
+					  </Style>
+					</Textbox>
+				  </CellContents>
+				</TablixCell>
+				<TablixCell><CellContents><Textbox Name="ftFill2"><Paragraphs><Paragraph><TextRuns><TextRun><Value></Value></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><TopBorder><Style>Solid</Style></TopBorder></Style></Textbox></CellContents></TablixCell>
+				<TablixCell><CellContents><Textbox Name="ftFill3"><Paragraphs><Paragraph><TextRuns><TextRun><Value></Value></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><TopBorder><Style>Solid</Style></TopBorder></Style></Textbox></CellContents></TablixCell>
+				<TablixCell><CellContents><Textbox Name="ftFill4"><Paragraphs><Paragraph><TextRuns><TextRun><Value></Value></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><TopBorder><Style>Solid</Style></TopBorder></Style></Textbox></CellContents></TablixCell>
+				<TablixCell><CellContents><Textbox Name="ftFill5"><Paragraphs><Paragraph><TextRuns><TextRun><Value></Value></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><TopBorder><Style>Solid</Style></TopBorder></Style></Textbox></CellContents></TablixCell>
+					<TablixCell><CellContents><Textbox Name="ftTotal"><Paragraphs><Paragraph><TextRuns><TextRun><Value>=Sum(Fields!ValorTotal.Value)</Value><Style><FontWeight>Bold</FontWeight></Style></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><Format>N2</Format><TextAlign>Right</TextAlign><PaddingLeft>2pt</PaddingLeft><PaddingRight>4pt</PaddingRight><TopBorder><Style>Solid</Style></TopBorder></Style></Textbox></CellContents></TablixCell>
+					<TablixCell><CellContents><Textbox Name="ftImpostos"><Paragraphs><Paragraph><TextRuns><TextRun><Value>=Sum(Fields!ValorImpostos.Value)</Value><Style><FontWeight>Bold</FontWeight></Style></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><Format>N2</Format><TextAlign>Right</TextAlign><PaddingLeft>2pt</PaddingLeft><PaddingRight>4pt</PaddingRight><TopBorder><Style>Solid</Style></TopBorder></Style></Textbox></CellContents></TablixCell>
+					<TablixCell><CellContents><Textbox Name="ftTotalImp"><Paragraphs><Paragraph><TextRuns><TextRun><Value>=Sum(Fields!ValorTotalComImpostos.Value)</Value><Style><FontWeight>Bold</FontWeight></Style></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><Format>N2</Format><TextAlign>Right</TextAlign><PaddingLeft>2pt</PaddingLeft><PaddingRight>4pt</PaddingRight><TopBorder><Style>Solid</Style></TopBorder></Style></Textbox></CellContents></TablixCell>
+			  </TablixCells>
+			</TablixRow>
+		  </TablixRows>
+		</TablixBody>
+		<TablixColumnHierarchy>
+		  <TablixMembers>
+			<TablixMember />
+			<TablixMember />
+			<TablixMember />
+			<TablixMember />
+			<TablixMember />
+			<TablixMember />
+			<TablixMember />
+			<TablixMember />
+		  </TablixMembers>
+		</TablixColumnHierarchy>
+		<TablixRowHierarchy>
+		  <TablixMembers>
+			<TablixMember>
+			  <KeepTogether>true</KeepTogether>
+			</TablixMember>
+			<TablixMember>
+			  <Group Name="GrpCliente">
+				<GroupExpressions>
+				  <GroupExpression>=Fields!ClienteId.Value</GroupExpression>
+				</GroupExpressions>
+			  </Group>
+			  <SortExpressions>
+				<SortExpression>
+				  <Value>=Fields!ClienteNome.Value</Value>
+				</SortExpression>
+			  </SortExpressions>
+			  <TablixMembers>
+				<TablixMember />
+				<TablixMember>
+				  <Group Name="Detalhe" />
+				</TablixMember>
+				<TablixMember />
+			  </TablixMembers>
+			</TablixMember>
+		  </TablixMembers>
+		</TablixRowHierarchy>
+		<DataSetName>Linhas</DataSetName>
+		<Top>1.4cm</Top>
+		<Left>0.2cm</Left>
+		<Height>2.25cm</Height>
+		<Width>19cm</Width>
+		<Style />
+	  </Tablix>
+
+	  <Textbox Name="txtResumo">
+		<CanGrow>true</CanGrow>
+		<KeepTogether>true</KeepTogether>
+		<Paragraphs>
+		  <Paragraph>
+			<TextRuns>
+			  <TextRun>
+				<Value>= "Qtd OS: " &amp; Count(Fields!OrdemServicoId.Value) &amp; " | Total: " &amp; FormatNumber(Sum(Fields!ValorTotal.Value), 2) &amp; " | Impostos: " &amp; FormatNumber(Sum(Fields!ValorImpostos.Value), 2) &amp; " | Total c/ Imp.: " &amp; FormatNumber(Sum(Fields!ValorTotalComImpostos.Value), 2)</Value>
+			  </TextRun>
+			</TextRuns>
+			<Style />
+		  </Paragraph>
+		</Paragraphs>
+		<Top>3.95cm</Top>
+		<Left>0.2cm</Left>
+		<Height>0.6cm</Height>
+		<Width>19cm</Width>
+		<Style>
+		  <FontSize>10pt</FontSize>
+		  <FontWeight>Bold</FontWeight>
+		</Style>
+	  </Textbox>
+
+	</ReportItems>
+	<Height>4.8cm</Height>
+	<Style />
+  </Body>
+  <Width>20cm</Width>
+  <Page>
+	<PageHeight>29.7cm</PageHeight>
+	<PageWidth>21cm</PageWidth>
+	<LeftMargin>1cm</LeftMargin>
+	<RightMargin>1cm</RightMargin>
+	<TopMargin>1cm</TopMargin>
+	<BottomMargin>1cm</BottomMargin>
+	<Style />
+  </Page>
+  <rd:ReportUnitType>Cm</rd:ReportUnitType>
+  <rd:ReportID>e694d0d4-1e5c-4c6d-9d86-0b15d2b7a54f</rd:ReportID>
+</Report>

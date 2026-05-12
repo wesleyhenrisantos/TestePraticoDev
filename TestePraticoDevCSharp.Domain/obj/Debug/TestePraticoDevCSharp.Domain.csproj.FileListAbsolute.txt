@@ -1,0 +1,6 @@
+D:\source\Trabalhos\Repos\TestePraticoDevCSharp\TestePraticoDevCSharp.Domain\bin\Debug\TestePraticoDevCSharp.Domain.dll
+D:\source\Trabalhos\Repos\TestePraticoDevCSharp\TestePraticoDevCSharp.Domain\bin\Debug\TestePraticoDevCSharp.Domain.pdb
+D:\source\Trabalhos\Repos\TestePraticoDevCSharp\TestePraticoDevCSharp.Domain\obj\Debug\TestePraticoDevCSharp.Domain.csproj.AssemblyReference.cache
+D:\source\Trabalhos\Repos\TestePraticoDevCSharp\TestePraticoDevCSharp.Domain\obj\Debug\TestePraticoDevCSharp.Domain.csproj.CoreCompileInputs.cache
+D:\source\Trabalhos\Repos\TestePraticoDevCSharp\TestePraticoDevCSharp.Domain\obj\Debug\TestePraticoDevCSharp.Domain.dll
+D:\source\Trabalhos\Repos\TestePraticoDevCSharp\TestePraticoDevCSharp.Domain\obj\Debug\TestePraticoDevCSharp.Domain.pdb

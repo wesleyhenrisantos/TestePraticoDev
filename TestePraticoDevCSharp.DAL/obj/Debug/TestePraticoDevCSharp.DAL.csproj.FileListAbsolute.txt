@@ -1,0 +1,9 @@
+D:\source\Trabalhos\Repos\TestePraticoDevCSharp\TestePraticoDevCSharp.DAL\bin\Debug\TestePraticoDevCSharp.DAL.dll
+D:\source\Trabalhos\Repos\TestePraticoDevCSharp\TestePraticoDevCSharp.DAL\bin\Debug\TestePraticoDevCSharp.DAL.pdb
+D:\source\Trabalhos\Repos\TestePraticoDevCSharp\TestePraticoDevCSharp.DAL\bin\Debug\TestePraticoDevCSharp.Domain.dll
+D:\source\Trabalhos\Repos\TestePraticoDevCSharp\TestePraticoDevCSharp.DAL\bin\Debug\TestePraticoDevCSharp.Domain.pdb
+D:\source\Trabalhos\Repos\TestePraticoDevCSharp\TestePraticoDevCSharp.DAL\obj\Debug\TestePraticoDevCSharp.DAL.csproj.AssemblyReference.cache
+D:\source\Trabalhos\Repos\TestePraticoDevCSharp\TestePraticoDevCSharp.DAL\obj\Debug\TestePraticoDevCSharp.DAL.csproj.CoreCompileInputs.cache
+D:\source\Trabalhos\Repos\TestePraticoDevCSharp\TestePraticoDevCSharp.DAL\obj\Debug\TestePra.99DD209E.Up2Date
+D:\source\Trabalhos\Repos\TestePraticoDevCSharp\TestePraticoDevCSharp.DAL\obj\Debug\TestePraticoDevCSharp.DAL.dll
+D:\source\Trabalhos\Repos\TestePraticoDevCSharp\TestePraticoDevCSharp.DAL\obj\Debug\TestePraticoDevCSharp.DAL.pdb
